@@ -46,7 +46,7 @@ int main()
     SystemAPI osAPI = buildAPI();
 
     #if defined(_WIN32)
-        appLoader.loadApplication("games/game.dll", &osAPI);
+        appLoader.loadApplication("bin/game.dll", &osAPI);
     #elif defined(__linux__) || defined(__APPLE__)
         appLoader.loadApplication("bin/game.so", &osAPI);
     #else
