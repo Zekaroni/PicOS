@@ -274,9 +274,9 @@ public:
         }
     }
 
-    void clear()
+    void clear(uint8_t color = 0x00)
     {
-        std::memset(drawBuffer, 0, SCREEN_HEIGHT * SCREEN_WIDTH);
+        std::memset(drawBuffer, color, SCREEN_HEIGHT * SCREEN_WIDTH);
     }
 
     // Swaps drawing and rendering buffer

@@ -1,11 +1,11 @@
 #include "raylib.h"
 #include <vector>
-#include "../emulator/raylib/RaylibAudioDriver.h"
-#include "../sound/MusicAPI.h"
+#include "../../emulator/raylib/RaylibAudioDriver.h"
+#include "../../sound/MusicAPI.h"
 
 int main()
 {
-    InitWindow(320, 240, "Modular Audio Sequencer");
+    InitWindow(320, 240, "Audio PicOS Test");
     SetTargetFPS(30); 
 
     AudioBuffer synthBuffer;

@@ -1,6 +1,6 @@
 #include <iostream>
-#include "../video/RenderEngine.h"
-#include "../emulator/raylib/RaylibVideoDriver.h"
+#include "../../video/RenderEngine.h"
+#include "../../emulator/raylib/RaylibVideoDriver.h"
 
 int main()
 {

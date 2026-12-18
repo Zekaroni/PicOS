@@ -21,7 +21,7 @@ extern "C"
         playerX    = 50;
         playerY    = 50;
         playerSize = 30;
-        speed      = 1;
+        speed      = 10;
     }
 
     APP_EXPORT void application_update(SystemAPI* api) 
@@ -30,6 +30,7 @@ extern "C"
         if (api->input->isPressed(Button::LEFT))  playerX-=speed;
         if (api->input->isPressed(Button::UP))    playerY-=speed;
         if (api->input->isPressed(Button::DOWN))  playerY+=speed;
+        if (api->input->isPressed(Button::A))     api->music->playNote(0, 54, 5);
         
         api->render->drawRectangle(playerX, playerY, playerSize, playerSize, 255);
     }

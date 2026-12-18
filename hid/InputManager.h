@@ -9,6 +9,10 @@ enum class Button
     RIGHT,
     A,
     B,
+    X,
+    Y,
+    L,
+    R,
     START,
     SELECT,
     MAX_BUTTONS
@@ -18,7 +22,7 @@ class InputManager
 {
 private:
     bool currentFrame[(int)Button::MAX_BUTTONS] = {false};
-    bool lastFrame[(int)Button::MAX_BUTTONS] = {false};
+    bool lastFrame[(int)Button::MAX_BUTTONS]    = {false};
 
 public:
     void setButtonState(Button btn, bool isDown)
